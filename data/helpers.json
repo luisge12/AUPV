@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1782762723941",
+    "name": "Tester Luis",
+    "email": "tester@example.com",
+    "phone": "+584121234567",
+    "help_type": "Voluntariado de Campo",
+    "message": "Hola, estoy listo para apoyar en el terreno!",
+    "created_at": "2026-06-29T19:52:03.941Z"
+  },
+  {
+    "id": "1782763232395",
+    "name": "Luis González",
+    "email": "luisge1299@gmail.com",
+    "phone": "+584149182889",
+    "help_type": "Donación Financiera",
+    "message": "asda",
+    "created_at": "2026-06-29T20:00:32.395Z"
+  }
+]
