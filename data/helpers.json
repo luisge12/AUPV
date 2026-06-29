@@ -16,5 +16,23 @@
     "help_type": "Donación Financiera",
     "message": "asda",
     "created_at": "2026-06-29T20:00:32.395Z"
+  },
+  {
+    "id": "1782764258573",
+    "name": "Luis González",
+    "email": "luisge1299@gmail.com",
+    "phone": "+584149182889",
+    "help_type": "Difusión y Prensa",
+    "message": "sdsfs",
+    "created_at": "2026-06-29T20:17:38.573Z"
+  },
+  {
+    "id": "1782765192993",
+    "name": "luis",
+    "email": "ejemplo@gmail.com",
+    "phone": "0412912882",
+    "help_type": "Donación Financiera",
+    "message": "www",
+    "created_at": "2026-06-29T20:33:12.993Z"
   }
 ]
